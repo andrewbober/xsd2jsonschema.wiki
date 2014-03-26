@@ -1,1 +1,1 @@
-Welcome to the xsd2jsonschema wiki!
+Welcome to the Xsd2JsonSchema wiki!
