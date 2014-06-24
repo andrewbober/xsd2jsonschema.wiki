@@ -1,5 +1,4 @@
-# Release Plan
-## Release 1
+# Release 1
 The initial release will provide support for the following XML Schema elements.
 * xs:annotation
 * xs:appinfo
@@ -24,8 +23,8 @@ The initial release will provide support for the following XML Schema elements.
 * xs:simpleType
 * xs:totalDigits
 
-## Release 2
+# Release 2
 Full support for XML Schema 1.0
 
-## Release 3
+# Release 3
 Full support for XML Schema 1.1
