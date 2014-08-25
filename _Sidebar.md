@@ -1,3 +1,3 @@
 * [[Home]]
 * [[Overview|Overview]]
-* [[Release Plan|Release Plan]]* [[Getting Started]]
+* [[Release Plan|Release Plan]]
